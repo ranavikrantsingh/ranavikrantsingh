@@ -1,25 +1,120 @@
-<h1 align="center">Hi 👋, I'm Rana Vikrant Singh Rathod</h1>
-<h3 align="center">A passionate Senior Software Engineer from India</h3>
+👋 Hi, I'm Rana Vikrant Singh Rathod
+<h3 align="center">🚀 Senior Software Engineer | Full-Stack Developer | Tech Enthusiast</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=ranavikrantsingh07&label=Profile%20views&color=0e75b6&style=flat" alt="ranavikrantsingh07" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=ranavikrantsingh07" alt="ranavikrantsingh07" /></a> </p>
-
-- 🔭 I’m currently working on my self
-
-- 👨‍💻 All of my projects are available at [https://ranavikrantsingh.netlify.app](https://ranavikrantsingh.netlify.app)
-
-- 💬 Ask me about **React,Next JS, Express Mongoose,React Native,Redux,Firebase,**
-
-- 📫 How to reach me **ranavikrantsinghrathod@gmail.com**
-
-- 📄 Know about my experiences [https://ranavikrantsingh.github.io](https://ranavikrantsingh.github.io)
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
+<p align="center">
+ <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=Building+Ideas+Into+Reality;Full+Stack+Web+Developer;React+%7C+Next.js+%7C+Node.js;Always+Learning+%26+Building" alt="Typing SVG" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com/amplify/" target="_blank" rel="noreferrer"> <img src="https://docs.amplify.aws/assets/logo-dark.svg" alt="amplify" width="40" height="40"/> </a> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://www.adobe.com/products/xd.html" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/adobe-xd.svg" alt="xd" width="40" height="40"/> </a> </p>
+<p align="center">
+ <img src="https://komarev.com/ghpvc/?username=ranavikrantsingh&label=Profile%20Views&color=7AA2F7&style=for-the-badge" alt="Profile Views" />
+</p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=ranavikrantsingh&show_icons=true&locale=en" alt="ranavikrantsingh" /></p>
+💫 About Me
+
+I'm a passionate Senior Software Engineer from India who loves transforming ideas into scalable, elegant, and high-performance digital experiences.
+
+💻 Experienced in Full-Stack Web and Mobile Application Development.
+⚡ Passionate about building scalable and user-friendly applications.
+🌱 Constantly learning and exploring modern technologies.
+🧠 Interested in system design, software architecture, and problem-solving.
+🤝 Open to exciting collaborations and innovative projects.
+🎯 Focused on writing clean, maintainable, and efficient code.
+"Great software is built with creativity, consistency, and a passion for solving problems."
+🛠️ Tech Stack & Tools
+
+Frontend Development
+
+<p>
+ <img src="https://skillicons.dev/icons?i=html,css,sass,js,ts,react,nextjs,redux" />
+</p>
+
+Backend Development
+
+<p>
+ <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,firebase" />
+</p>
+
+Mobile Development
+
+<p>
+ <img src="https://skillicons.dev/icons?i=android,react" />
+</p>
+
+Cloud, Tools & Design
+
+<p>
+ <img src="https://skillicons.dev/icons?i=aws,amplify,git,github,postman,figma,linux,vscode" />
+</p>
+
+🚀 What I'm Currently Exploring
+
+Advanced React & Next.js architecture
+Scalable backend development
+System Design & Software Architecture
+Performance optimization
+Cloud infrastructure and deployment
+Modern application development practices
+🌟 Featured Projects
+
+Here are some projects I'm proud of:
+
+<!-- Replace these placeholders with your actual repository links -->
+
+🚀 Project One – A modern application built with React and Node.js.
+⚡ Project Two – A scalable full-stack application using Next.js and MongoDB.
+📱 Project Three – A cross-platform mobile application built with React Native.
+🔗 Explore all my projects: GitHub Repositories
+
+📊 GitHub Statistics
+
+<p align="center">
+ <img height="180em" src="https://github-readme-stats.vercel.app/api?username=ranavikrantsingh&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
+ <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ranavikrantsingh&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
+
+<p align="center">
+ <img src="https://streak-stats.demolab.com?user=ranavikrantsingh&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+
+🐍 Contribution Graph
+
+<p align="center">
+ <img src="https://raw.githubusercontent.com/ranavikrantsingh/ranavikrantsingh/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation" />
+</p>
+
+🏆 GitHub Achievements
+
+<p align="center">
+ <img src="https://github-profile-trophy.vercel.app/?username=ranavikrantsingh&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" alt="GitHub Trophies" />
+</p>
+
+🌐 Let's Connect
+
+<p align="center">
+ <a href="https://ranavikrantsingh.netlify.app">
+ <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-7AA2F7?style=for-the-badge&logo=googlechrome&logoColor=white" />
+ </a>
+ <a href="https://ranavikrantsingh.github.io">
+ <img src="https://img.shields.io/badge/Resume-View%20Experience-7AA2F7?style=for-the-badge&logo=readthedocs&logoColor=white" />
+ </a>
+ <a href="mailto:ranavikrantsinghrathod@gmail.com">
+ <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+ </a>
+ <a href="https://github.com/ranavikrantsingh">
+ <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+ </a>
+</p>
+
+💭 A Little Inspiration
+
+<p align="center">
+ <i>"First, solve the problem. Then, write the code."</i>
+ <br/>
+ <b>— John Johnson</b>
+</p>
+
+<p align="center">
+ <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1B27,50:414868,100:7AA2F7&height=120&section=footer" width="100%" />
+</p>
+
+<h3 align="center">✨ Thanks for visiting my profile! Happy Coding! 🚀</h3>
