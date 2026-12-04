@@ -65,7 +65,7 @@ I'm a passionate Senior Software Engineer from India who loves transforming idea
 ## Certifications
 
 - 🎓 **Claude Certified Architect – Foundations**
-
+- [Verify Certificate on Credly](https://www.credly.com/badges/b564414a-6f73-43ce-8000-f1015a1f8473/linked_in?t=toura3)
 ---
 
 ## What I'm Currently Exploring
