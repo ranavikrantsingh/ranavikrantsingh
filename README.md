@@ -7,7 +7,7 @@
 
 ### 🚀 Senior Software Engineer | Full-Stack Developer | Tech Enthusiast
 
-*Building Ideas Into Reality • React | Next.js | Node.js • Always Learning & Building*
+*Building Ideas Into Reality • React | React Native | Next.js | Node.js • Always Learning & Building*
 
 [![Claude Certified Architect](https://img.shields.io/badge/Claude-Certified%20Architect%20Foundations-D97757?style=for-the-badge&logo=anthropic&logoColor=white)](#certifications)
 
