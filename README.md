@@ -1,6 +1,9 @@
+
 <div align="center">
 
-# Rana Vikrant Singh Rathod
+# Rana Vikrant Singh Rathore
+
+<img src="https://github.com/ranavikrantsingh.png" width="160" height="160" alt="Rana Vikrant Singh Rathod" style="border-radius: 50%; object-fit: cover;" />
 
 ### 🚀 Senior Software Engineer | Full-Stack Developer | Tech Enthusiast
 
@@ -49,11 +52,11 @@ I'm a passionate Senior Software Engineer from India who loves transforming idea
 
 ### Mobile
 
-<img src="https://skillicons.dev/icons?i=android,react" alt="Mobile skills" />
+<img src="https://skillicons.dev/icons?i=react" alt="Mobile skills" />
 
 ### Cloud, Tools & Design
 
-<img src="https://skillicons.dev/icons?i=aws,amplify,git,github,postman,figma,linux,vscode" alt="Cloud and tools skills" />
+<img src="https://skillicons.dev/icons?i=aws,azure,git,github,postman,figma,linux,vscode" alt="Cloud and tools skills" />
 
 </div>
 
@@ -85,6 +88,7 @@ Feel free to open an issue on my GitHub profile:
 👉 [Ask me anything](https://github.com/ranavikrantsingh/ranavikrantsingh/issues)
 
 ---
+
 ## Let's Connect
 
 <div align="center">
@@ -97,6 +101,7 @@ Feel free to open an issue on my GitHub profile:
 ---
 
 *"First, solve the problem. Then, write the code."*
+
 **— John Johnson**
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1B27,50:414868,100:7AA2F7&height=120&section=footer" width="100%" alt="Footer" />
