@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# Rana Vikrant Singh Rathore
+# Rana Vikrant Singh Rathod
 
 <img src="https://github.com/ranavikrantsingh.png" width="160" height="160" alt="Rana Vikrant Singh Rathod" style="border-radius: 50%; object-fit: cover;" />
 
