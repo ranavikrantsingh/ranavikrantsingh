@@ -76,6 +76,15 @@ I'm a passionate Senior Software Engineer from India who loves transforming idea
 
 ---
 
+## Bring It On!
+
+Have questions, ideas, or interesting challenges?
+
+Feel free to open an issue on my GitHub profile:
+
+👉 [Ask me anything](https://github.com/ranavikrantsingh/ranavikrantsingh/issues)
+
+---
 ## Let's Connect
 
 <div align="center">
