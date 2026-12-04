@@ -48,7 +48,7 @@ I'm a passionate Senior Software Engineer from India who loves transforming idea
 
 ### Backend
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,firebase,redis" alt="Backend skills" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,firebase,redis,nestjs,docker" alt="Backend skills" />
 
 ### Mobile
 
@@ -56,7 +56,7 @@ I'm a passionate Senior Software Engineer from India who loves transforming idea
 
 ### Cloud, Tools & Design
 
-<img src="https://skillicons.dev/icons?i=aws,azure,git,github,postman,figma,linux,vscode" alt="Cloud and tools skills" />
+<img src="https://skillicons.dev/icons?i=aws,azure,git,github,postman,figma,linux,vscode,netlify" alt="Cloud and tools skills" />
 
 </div>
 
