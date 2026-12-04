@@ -3,8 +3,6 @@
 
 # Rana Vikrant Singh Rathod
 
-<img src="https://github.com/ranavikrantsingh.png" width="160" height="160" alt="Rana Vikrant Singh Rathod" style="border-radius: 50%; object-fit: cover;" />
-
 ### 🚀 Senior Software Engineer | Full-Stack Developer | Tech Enthusiast
 
 *Building Ideas Into Reality • React | React Native | Next.js | Node.js • Always Learning & Building*
